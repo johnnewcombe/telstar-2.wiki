@@ -8,7 +8,7 @@ from [here](https://bitbucket.org/johnnewcombe/telstar-2/downloads/). Full detai
 Service can be found here [The Telstar Viewdata System](https://glasstty.com/telstar).
 
 <!--![frames_in_grid_700.png](https://bitbucket.org/repo/aK55EE6/images/783535623-frames_in_grid_700.png)-->
-![Pages_wide.png](https://bitbucket.org/repo/LXaBk6A/images/987672554-Pages_wide.png)
+![Pages_wide.png](https://raw.githubusercontent.com/wiki/johnnewcombe/telstar-2/files/pages_wide.png)
 
 ## Introduction
 
