@@ -39,7 +39,7 @@ Shown below is a more complete example of a JSON defined frame. With this partic
 
 ## Adding Frames to the System
 
-Frames can be added to the system using [the Telstar API](The Telstar API.md).
+Frames can be added to the system using [the Telstar API](TheTelstarAPI).
 
 The Telstar API, in conjunction with the cross platform Telstar Util software, provides a simple method of creating and managing pages.
 
@@ -47,7 +47,7 @@ The API can be used to retrieve and update frames and configuring routing. The A
 
 Data is passed to and from the API in JSON format, making the system very simple to use in any programming language. The whole API could be used without any programming at all by using a command line utility such as CURL.
 
-_Further details of the Telstar API can be found in the section [The Telstar API](The Telstar API.md)._
+_Further details of the Telstar API can be found in the section [The Telstar API](TheTelstarAPI)._
 
 ## Adding Content with the Edit.tf editor
 
@@ -91,13 +91,13 @@ Content can be added directly to the JSON file using a very simple markup. For e
 
 This frame uses markup in the title and the content, The title is specified as [D]ouble height and the three words used in the content are coloured yellow, cyan and magenta respectively.
 
-Full details of markup can be found in the [Markup](Markup.md) section.
+Full details of markup can be found in the [Markup](Markup) section.
 
 # Complete Frame Description
 
 The frame below is a standard information page from the TELSTAR system shown in its JSON format. It represents the first frame of page 9. Taking this frame as an example, a description of the fields and their meaning is decribed below.
 
-_The full json schema can be found [here](Frame Schema.md)._
+_The full json schema can be found [here](FrameSchema)._
 
      {
     	"pid": {
@@ -191,14 +191,14 @@ The API supports the following frame types _initial_, _mainindex_, _information_
 
       "frame-type": "information",
 
-* __initial__: This frame type is used on the start page, see [Configuration Options](Configuration Options.md). Typically only one of these frames would exist within a system.
-* __mainindex__: This frame type is used on the main index page. , see [Configuration Options](Configuration Options.md). Only one of these frames should exist within a system.
+* __initial__: This frame type is used on the start page, see [Configuration Options](ConfigurationOptions). Typically only one of these frames would exist within a system.
+* __mainindex__: This frame type is used on the main index page. , see [Configuration Options](ConfigurationOptions). Only one of these frames should exist within a system.
 * __information__: This frame type is used for all normal content frames.
 * __exit__: This frame type is used for an exit page, any number of exit pages can be defined. When an exit page is rendered it will close the connection.
 * __gateway__: This page type is used to define a gateway page and is used in conjunction with the connection element (see below).
 * __test__: This page type indicates a test page and prevents navigation and system messages from being shown. this is typically used for frames that need to use the whole display such as 'test cards' etc.
-* __telesoftware__: Telesoftware frames (see [Telesoftware](Telesoftware.md)).
-* __response__: This frame type is used for response frames. See [Implementing Response Frames](Implementing Response Frames.md).
+* __telesoftware__: Telesoftware frames (see [Telesoftware](Telesoftware)).
+* __response__: This frame type is used for response frames. See [Implementing Response Frames](ImplementingResponseFrames).
 * __system__: Reserved for use internally.
 * __exception__: Reserved for use internally.
 

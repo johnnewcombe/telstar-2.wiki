@@ -54,7 +54,7 @@ The following docker-compose yaml file can be used to manage the Telstar applica
       telstar-volume:
         name: telstar-volume
 
-The following docker-compose file starts three Telstar servers all talking to the same database server, however the third server (telstar-server-03) includes an environment variable that ensures that it uses the _secondary_ database. This _secondary_ database collection is typically used to test content before publishing it to the primary database collection. Further details of all of the available environment variables can be found in the section [Configuration Options](Configuration Options.md). In addition, the Telstar API is launched as a separate container.
+The following docker-compose file starts three Telstar servers all talking to the same database server, however the third server (telstar-server-03) includes an environment variable that ensures that it uses the _secondary_ database. This _secondary_ database collection is typically used to test content before publishing it to the primary database collection. Further details of all of the available environment variables can be found in the section [Configuration Options](ConfigurationOptions). In addition, the Telstar API is launched as a separate container.
 
     version: "3.8"
     services:

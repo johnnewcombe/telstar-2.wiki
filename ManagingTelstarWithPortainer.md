@@ -35,6 +35,6 @@ Portainer is listening by default on port 9000 on the remote server. After execu
 
 ## Using Stacks
 
-The Stacks feature of Portainer provide a simple way to manage Docker Compose files, Simply paste the Docker Compose file into a new Portainer stack and manage within Portainer, see  [Orchestrating Telstar with Docker Compose](Orchestrating Telstar with Docker Compose.md) for details of Docker Compose files and [https://www.portainer.io/blog/stacks-docker-compose-the-portainer-way](https://www.portainer.io/blog/stacks-docker-compose-the-portainer-way) for details of using Docker Compose with Portainer.
+The Stacks feature of Portainer provide a simple way to manage Docker Compose files, Simply paste the Docker Compose file into a new Portainer stack and manage within Portainer, see  [Orchestrating Telstar with Docker Compose](OrchestratingTelstarWithDockerCompose.md) for details of Docker Compose files and [https://www.portainer.io/blog/stacks-docker-compose-the-portainer-way](https://www.portainer.io/blog/stacks-docker-compose-the-portainer-way) for details of using Docker Compose with Portainer.
 
 ![portainer_stacks.png](https://bitbucket.org/repo/aK55EE6/images/1222278698-portainer_stacks.png)

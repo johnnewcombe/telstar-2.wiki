@@ -6,11 +6,11 @@ Version 2 of the Telstar Videotex Service components. Ignore everything you have
 
 ## Settings
 
-* Settings should be set using environment variables (see [Configuration Options](Configuration Options.md)). Environment Variables can be specified in the docker-compose.yml file if appropriate (see [Orchestrating Telstar with Docker Compose](Orchestrating Telstar with Docker Compose.md)).
+* Settings should be set using environment variables (see [Configuration Options](ConfigurationOptions)). Environment Variables can be specified in the docker-compose.yml file if appropriate (see [Orchestrating Telstar with Docker Compose](OrchestratingTelstarWithDockerCompose)).
 
 ## Plugins
 
-Plugins have been completely re-written and are much simpler to use (see [Implementing Response Frames](Implementing Response Frames.md)).
+Plugins have been completely re-written and are much simpler to use (see [Implementing Response Frames](ImplementingResponseFrames)).
 
 ## Content Field
 

@@ -6,7 +6,7 @@ Response frames are frames that can be used to present the user with a form to c
 
 ## Frame Definition
 
-The response frame has a type of _response_ (see [Frames](Frames.md))  e.g.
+The response frame has a type of _response_ (see [Frames](Frames))  e.g.
 
     "frame-type": "information",
 
@@ -59,6 +59,6 @@ To copy a custom program or script file to the container for use with a response
 
     docker cp mycustomprogram mycontainername:/opt/telstar/volume
 
-The above command assumes that the volume path is set at its default value. See [[Configuration Options]].
+The above command assumes that the volume path is set at its default value. See [Configuration Options](ConfigurationOptions).
 
 

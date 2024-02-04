@@ -2,7 +2,7 @@
 
 ## Introduction
 
-Frames can be added to the system using either the Telstar API or by using a plug-in (see [Implementing Response Frames](Implementing Response Frames.md))
+Frames can be added to the system using either the Telstar API or by using a plug-in (see [Implementing Response Frames](ImplementingResponseFrames))
 
 The Telstar API, in conjunction with the cross-platform Telstar Util software, provides a simple method of creating and managing pages. Data is passed to and from the API in JSON format, making the system very simple to use in any programming language.
 

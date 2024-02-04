@@ -25,13 +25,13 @@ In order to add some example content to the system, the _init_ parameter can be 
 
     $ docker run --rm -d --name telstar-server --network telstar-network -p 6512:6512 -v telstar-volume:/opt/telstar/volume johnnewcombe/telstar:amd64-2.0-RC3.23 server --port=6512 --init
 
-If the _--init_ switch is used as in the example above, the service will be running with some example content (see [Example Content](Example Content.md)) and can be accessed using a suitable client.
+If the _--init_ switch is used as in the example above, the service will be running with some example content (see [Example Content](ExampleContent)) and can be accessed using a suitable client.
 
-In order to add additional content to the system the Telstar API can be used, this can be started as follows (see [the Telstar API](The Telstar API.md) for mor details).
+In order to add additional content to the system the Telstar API can be used, this can be started as follows (see [the Telstar API](TheTelstarAPI) for mor details).
 
     docker run --rm -d --name telstar-api --network telstar-network -p 8011:8011 -e TELSTAR_API_USERID=2222222222 -e TELSTAR_API_PASSWORD=1234 -e TELSTAR_COOKIE_SECRET=b6c7a826-96d6-4f45-88c4-3cf27cc2c647 johnnewcombe/telstar:amd64-2.0-RC3.23 api --port 8001 --init
 
-The simplest way to test the system from a desktop machine is to use the [Telstar Viewdata Client](Telstar Viewdata Client.md) alternatively Telnet can be used. TELSTAR is not a Telnet application but telnet can be used to provide a _sanity check_ e.g.
+The simplest way to test the system from a desktop machine is to use the [Telstar Viewdata Client](TelstarViewdataClient) alternatively Telnet can be used. TELSTAR is not a Telnet application but telnet can be used to provide a _sanity check_ e.g.
 
     $ telnet <ip-of-docker-host> <port-used-for-telstar>
 

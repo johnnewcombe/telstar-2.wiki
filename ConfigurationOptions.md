@@ -80,7 +80,7 @@ This is for future use and can be ignored the default setting is:
 
 ### TELSTAR_SERVER_DISPLAY_NAME
 
-This is the display name of the viewdata server and is used in place of the [SERVER] placeholder tag, see [Frames](Frames.md) for more details on placeholder tags. The default value is:
+This is the display name of the viewdata server and is used in place of the [SERVER] placeholder tag, see [Frames](Frames) for more details on placeholder tags. The default value is:
 
     DUKE
 
@@ -186,4 +186,4 @@ This is the default top row header text for each frame. This can be overridden o
 
 ### TELSTAR_ANTIOPE
 
-See [Minitel Support](Minitel.md).
+See [Minitel Support](Minitel).
