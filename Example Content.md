@@ -1,24 +1,5 @@
 # Example Content
 
-## Contents
-
-* [Introduction](home)
-* [Installing Telstar](Installing Telstar)
-* [Configuration Options](Configuration Options)
-* [Frames](Frames)
-* [Frame Schema](Frame Schema)
-* [Telstar Markup](Markup)
-* [Implementing Response Frames](Implementing Response Frames)
-* [Minitel Support](Minitel)
-* [Frame Routing](Routing)
-* [Telesoftware](Telesoftware)
-* [Telstar Viewdata Client](Telstar Viewdata Client)
-* [The Telstar API](The Telstar API)
-* [Managing Telstar with Portainer](Managing Telstar with Portainer)
-* [Orchestrating Telstar with Docker Compose](Orchestrating Telstar with Docker Compose)
-* [Orchestrating Telstar with Kubernetes](Orchestrating Telstar with Kubernetes)
-* [Differences Between Version 1.x and 2.x](Version Differences)
-
 ## Creating Example Content
 
 When starting the Telstar server, the following switch can be used to generate system pages and example content.

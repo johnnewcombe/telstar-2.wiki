@@ -1,24 +1,5 @@
 # Implementing Response Frames
 
-## Contents
-
-* [Introduction](home)
-* [Installing Telstar](Installing Telstar)
-* [Configuration Options](Configuration Options)
-* [Example Content](Example Content)
-* [Frames](Frames)
-* [Frame Schema](Frame Schema)
-* [Telstar Markup](Markup)
-* [Minitel Support](Minitel)
-* [Frame Routing](Routing)
-* [Telesoftware](Telesoftware)
-* [Telstar Viewdata Client](Telstar Viewdata Client)
-* [The Telstar API](The Telstar API)
-* [Managing Telstar with Portainer](Managing Telstar with Portainer)
-* [Orchestrating Telstar with Docker Compose](Orchestrating Telstar with Docker Compose)
-* [Orchestrating Telstar with Kubernetes](Orchestrating Telstar with Kubernetes)
-* [Differences Between Version 1.x and 2.x](Version Differences)
-
 ## Introduction
 
 Response frames are frames that can be used to present the user with a form to complete. This form can then be processed by a program external to Telstar. The results of the external program are automatically passed back to Telstar for presentation to the user etc.

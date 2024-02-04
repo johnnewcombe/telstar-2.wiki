@@ -2,26 +2,6 @@
 
 Version 2 of the Telstar Videotex Service components. Ignore everything you have learn't !!!
 
-## Contents
-
-* [Introduction](home)
-* [Installing Telstar](Installing Telstar)
-* [Configuration Options](Configuration Options)
-* [Example Content](Example Content)
-* [Frames](Frames)
-* [Frame Schema](Frame Schema)
-* [Telstar Markup](Markup)
-* [Implementing Response Frames](Implementing Response Frames)
-* [Minitel Support](Minitel)
-* [Frame Routing](Routing)
-* [Telesoftware](Telesoftware)
-* [Telstar Viewdata Client](Telstar Viewdata Client)
-* [The Telstar API](The Telstar API)
-* [Managing Telstar with Portainer](Managing Telstar with Portainer)
-* [Orchestrating Telstar with Docker Compose](Orchestrating Telstar with Docker Compose)
-* [Orchestrating Telstar with Kubernetes](Orchestrating Telstar with Kubernetes)
-* [Differences Between Version 1.x and 2.x](Version Differences)
-
 ## Main Differences Between v2.0 and Previous Versions.
 
 ## Settings

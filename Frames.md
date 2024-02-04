@@ -1,24 +1,5 @@
 # Frames
 
-## Contents
-
-* [Introduction](home)
-* [Installing Telstar](Installing Telstar)
-* [Configuration Options](Configuration Options)
-* [Example Content](Example Content)
-* [Frame Schema](Frame Schema)
-* [Telstar Markup](Markup)
-* [Implementing Response Frames](Implementing Response Frames)
-* [Minitel Support](Minitel)
-* [Frame Routing](Routing)
-* [Telesoftware](Telesoftware)
-* [Telstar Viewdata Client](Telstar Viewdata Client)
-* [The Telstar API](The Telstar API)
-* [Managing Telstar with Portainer](Managing Telstar with Portainer)
-* [Orchestrating Telstar with Docker Compose](Orchestrating Telstar with Docker Compose)
-* [Orchestrating Telstar with Kubernetes](Orchestrating Telstar with Kubernetes)
-* [Differences Between Version 1.x and 2.x](Version Differences)
-
 ## Introduction
 
 As is typical with interactive videotex systems, pages are numbered from 0 to 999999999 and consist of one or more frames with the suffix a-z, for example the first frame for page 200 would be 200a, the second 200b and so on (see _Routing]]) for more details). These frames are stored within TELSTAR's database as _JSON_ objects (see https://www.json.org/) and uploaded to Telstar using a simple command line utility.

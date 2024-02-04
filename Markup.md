@@ -1,24 +1,5 @@
 # Telstar Markup
 
-## Contents
-
-* [Introduction](home)
-* [Installing Telstar](Installing Telstar)
-* [Configuration Options](Configuration Options)
-* [Example Content](Example Content)
-* [Frames](Frames)
-* [Frame Schema](Frame Schema)
-* [Implementing Response Frames](Implementing Response Frames)
-* [Minitel Support](Minitel)
-* [Frame Routing](Routing)
-* [Telesoftware](Telesoftware)
-* [Telstar Viewdata Client](Telstar Viewdata Client)
-* [The Telstar API](The Telstar API)
-* [Managing Telstar with Portainer](Managing Telstar with Portainer)
-* [Orchestrating Telstar with Docker Compose](Orchestrating Telstar with Docker Compose)
-* [Orchestrating Telstar with Kubernetes](Orchestrating Telstar with Kubernetes)
-* [Differences Between Version 1.x and 2.x](Version Differences)
-
 ## Markup
 
 Markup can be used in the content and title data fields and is a quick and easy way to create viewdata frame content.

@@ -1,24 +1,5 @@
 # Orchestrating Telstar with Kubernetes
 
-## Contents
-
-* [Introduction](home)
-* [Installing Telstar](Installing Telstar)
-* [Configuration Options](Configuration Options)
-* [Example Content](Example Content)
-* [Frames](Frames)
-* [Frame Schema](Frame Schema)
-* [Telstar Markup](Markup)
-* [Implementing Response Frames](Implementing Response Frames)
-* [Minitel Support](Minitel)
-* [Frame Routing](Routing)
-* [Telesoftware](Telesoftware)
-* [Telstar Viewdata Client](Telstar Viewdata Client)
-* [The Telstar API](The Telstar API)
-* [Managing Telstar with Portainer](Managing Telstar with Portainer)
-* [Orchestrating Telstar with Docker Compose](Orchestrating Telstar with Docker Compose)
-* [Differences Between Version 1.x and 2.x](Version Differences)
-
 # Using Kubernetes
 
 Although not officially supported, Telstar can be managed by Kubernetes if required and the following configuration files present an example of how this could be achieved using either Node ports or a cloud provider's Load Balancer.
