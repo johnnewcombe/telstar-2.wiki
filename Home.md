@@ -10,25 +10,6 @@ Service can be found here [The Telstar Viewdata System](https://glasstty.com/tel
 <!--![frames_in_grid_700.png](https://bitbucket.org/repo/aK55EE6/images/783535623-frames_in_grid_700.png)-->
 ![Pages_wide.png](https://bitbucket.org/repo/LXaBk6A/images/987672554-Pages_wide.png)
 
-## Contents
-
-* [Installing Telstar](InstallingTelstar)
-* [Configuration Options](ConfigurationOptions)
-* [Example Content](ExampleContent)
-* [Frames](Frames)
-* [Frame Schema](FrameSchema)
-* [Telstar Markup](Markup)
-* [Implementing Response Frames](ImplementingResponseFrames)
-* [Minitel Support](Minitel)
-* [Frame Routing](Routing)
-* [Telesoftware](Telesoftware)
-* [Telstar Viewdata Client](TelstarViewdataClient)
-* [The Telstar API](TheTelstarAPI)
-* [Managing Telstar with Portainer](ManagingTelstarWithPortainer)
-* [Orchestrating Telstar with Docker Compose](OrchestratingTelstarWithDockerCompose)
-* [Orchestrating Telstar with Kubernetes](OrchestratingTelstarWithKubernetes)
-* [Differences Between Version 1.x and 2.x](VersionDifferences)
-
 ## Introduction
 
 TELSTAR is both a viewdata system and a viewdata service. The articles here relate mainly to installing and managing a
