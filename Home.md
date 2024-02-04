@@ -12,7 +12,7 @@ Service can be found here [The Telstar Viewdata System](https://glasstty.com/tel
 
 ## Contents
 
-* [Installing Telstar]("Installing Telstar")
+* [Installing Telstar](InstallingTelstar)
 * [Configuration Options](Configuration Options)
 * [Example Content](Example Content)
 * [Frames](Frames)
