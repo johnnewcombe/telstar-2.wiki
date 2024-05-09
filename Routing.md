@@ -53,4 +53,4 @@ There exists a special frame type that will allow a frame to redirect to another
       "visible": true
     }
 
-See [Frames](Frames.md) for more information on frame redirects.
+See [Frames](Frames) for more information on frame redirects.

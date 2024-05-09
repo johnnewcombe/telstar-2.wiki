@@ -6,4 +6,4 @@ The Telstar Viewdata client is available for Mac, Linux and Windows and has no d
 
 Linux (amd64) Linux (arm64) MacOS (arm64) Windows (386) Windows (amd64)
 
-The software can be downloaded from https://glasstty.com/?p=1.
+The software can be downloaded from [here](https://github.com/johnnewcombe/telstar-2/releases)

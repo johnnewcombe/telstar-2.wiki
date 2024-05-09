@@ -2,11 +2,11 @@
 
 ## Introduction
 
-As is typical with interactive videotex systems, pages are numbered from 0 to 999999999 and consist of one or more frames with the suffix a-z, for example the first frame for page 200 would be 200a, the second 200b and so on (see _Routing]]) for more details). These frames are stored within TELSTAR's database as _JSON_ objects (see https://www.json.org/) and uploaded to Telstar using a simple command line utility.
+As is typical with interactive videotex systems, pages are numbered from 0 to 999999999 and consist of one or more frames with the suffix a-z, for example the first frame for page 200 would be 200a, the second 200b and so on (see [Routing](Routing) for more details). These frames are stored within TELSTAR's database as _JSON_ objects (see https://www.json.org/) and uploaded to Telstar using a simple command line utility.
 
 The Telstar utility program simply interacts with the Telstar API which is a restful API. This can be used directly by any software making it simple to programitically manage pages and routing information.
 
-Frames are defined in JSON. The simplest frame that can be viewed on TELSTAR would be as follows. This would create a simple information frame with some flashing content. In this example [Markup](Markup.md) has been used within the content, however, other content types can be used including edi.tf urls, see below.
+Frames are defined in JSON. The simplest frame that can be viewed on TELSTAR would be as follows. This would create a simple information frame with some flashing content. In this example [Markup](Markup) has been used within the content, however, other content types can be used including edi.tf urls, see below.
 
     {
       "pid": {
@@ -20,7 +20,7 @@ Frames are defined in JSON. The simplest frame that can be viewed on TELSTAR wou
       }
     }
 
-Shown below is a more complete example of a JSON defined frame. With this particular frame, the actual viewdata content has been created using the editor at http://edit.tf, this can be seen in the _content.data_ and _content.type_ keys. Both the edit.tf and zxnet (https://zxnet.co.uk/teletext/editor/) editors are supported. The example below is a simple information page with some simple routing (see [Routing](Routing.md)). Clicking the _content.data_ link, or pasteing the value into a browser will show the page and allow it to be edited. It is not necessary to use the http://edit.tf editor, this is just one possible option.
+Shown below is a more complete example of a JSON defined frame. With this particular frame, the actual viewdata content has been created using the editor at http://edit.tf, this can be seen in the _content.data_ and _content.type_ keys. Both the edit.tf and zxnet (https://zxnet.co.uk/teletext/editor/) editors are supported. The example below is a simple information page with some simple routing (see [Routing](Routing). Clicking the _content.data_ link, or pasteing the value into a browser will show the page and allow it to be edited. It is not necessary to use the http://edit.tf editor, this is just one possible option.
 
     {
       "pid": {
@@ -238,7 +238,7 @@ Content types:
 
 * __zxnet__: If set, then the content will be treated as an zxnet editor url. This is converted to RawV before being rendered.
 * __edit.tf__: If set, then the content will be treated as an edit.tf url. This is converted to RawV before being rendered.
-* __markup__: If set, then the content will be treated as _markup_ content. Full details of _markup_ can be found in the section [Markup](Markup.md)
+* __markup__: If set, then the content will be treated as _markup_ content. Full details of _markup_ can be found in the section [Markup](Markup)
 * __rawV__: If set, then the content will be treated as raw videotex data. This is 7bit (00-7F) videotex format with control chars between 00-1F and escaped codes for alpha and graphic attributes. Ideally rows should have any trailing spaces removed and replaced with with a CR/LF combination. This will be rendered as is.
 * __rawT__: If set, then the content will be treated as raw teletex data. This is a 24 x 40 block of 7 bits chars (960 chars) in Teletext format (range 00-7F). This format is used internally when manipulating page data. It will be converted to RawV before being rendered.
 
@@ -345,7 +345,7 @@ These fields should be used when the frame type is set to be a _response-frame_.
 
 There are two main sections, _response-data_ and _response-action_. Below is an example of a response frame used for the Telstar weather page. The frame is created in the normal way using _markup_ or _edit.tf_. In this example the text _Town/Cty_ has been positioned near the centre of the page. Immediately to the right of this is a field for the user to enter either a Town or City, the _response-data_ section defines that field. Once the user submits the frame the section _response-action_ determines what happens. In the example here a binary file (_telstar-openweather-linux-amd64_), stored in the containers volume directory is executed with a single argument (_myopenweatherapikey_). Note that the _post-action-frame_ is set to 290b, in this example frame 290b is dynamically generated by the binary file _telstar-openweather-linux-amd64_ and contains the weather forecast.
 
-Full details of how to implement response frames are detailed in the section [Implementing Response Frames](Implementing Response Frames.md).
+Full details of how to implement response frames are detailed in the section [Implementing Response Frames](Implementing Response Frames).
     "response-data": {
         "response-fields": [
             {
@@ -372,12 +372,12 @@ Full details of how to implement response frames are detailed in the section [Im
 
 ### navmessage-select
 
-Allows the _navigation_ system message to be customised at frame level. In most cases this can be left blank in order that the system default is used instead, see [Configuration Options](Configuration Options.md).
+Allows the _navigation_ system message to be customised at frame level. In most cases this can be left blank in order that the system default is used instead, see [Configuration Options](Configuration Options).
 
         "navmessage-select": "[B][n][Y]Select item or[W]*page# : [_+]",
 
 ### navmessage-notfound
 
-Allows the _not found_ system message to be customised at frame level. In most cases this can be left blank in order that the system default is used instead, see [Configuration Options](Configuration Options.md).
+Allows the _not found_ system message to be customised at frame level. In most cases this can be left blank in order that the system default is used instead, see [Configuration Options](Configuration Options).
 
         "navmessage-notfound": "[B][n][Y]Page not Found :[W]"

@@ -2,7 +2,7 @@
 
 ## Pull the Images and Run the Containers
 
-It is highly recommended that the Stacks feature of Portainer, inconjunction with a compose file is used to install and manage Telstar. But to get started quickly the following docker commands can be used. See [Managing Telstar with Portainer](Managing Telstar with Portainer.md) and [Orchestrating Telstar with Docker Compose](Orchestrating Telstar with Docker Compose.md).
+It is highly recommended that the Stacks feature of Portainer, inconjunction with a compose file is used to install and manage Telstar. But to get started quickly the following docker commands can be used. See [Managing Telstar with Portainer](Managing Telstar with Portainer) and [Orchestrating Telstar with Docker Compose](Orchestrating Telstar with Docker Compose).
 
 Pull the required images as follows (example shows amd64 image, see https://hub.docker.com/repository/docker/johnnewcombe/telstar/tags?page=1&ordering=last_updated) for the latest version for your architecture.
 

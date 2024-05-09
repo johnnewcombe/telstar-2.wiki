@@ -1,13 +1,10 @@
 # The Telstar Viewdata System
 
 Please note this wiki relates to __TELSTAR 2.0__ only. Telstar 1.0 is no longer under development. For the main
-differences between this version and previous versions see [Version Differences](VersionDifferences.md).
+differences between this version and previous versions see [Version Differences](VersionDifferences).
 
 If you have arrived here but simply want to download the __Telstar Viewdata Client__, it can be downloaded
-from [here](https://bitbucket.org/johnnewcombe/telstar-2/downloads/). Full details of the client and Telstar Videotext
-Service can be found here [The Telstar Viewdata System](https://glasstty.com/telstar).
-
-<!--![frames_in_grid_700.png](https://bitbucket.org/repo/aK55EE6/images/783535623-frames_in_grid_700.png)-->
+from [here](https://github.com/johnnewcombe/telstar-2/releases). 
 ![Pages_wide.png](https://raw.githubusercontent.com/wiki/johnnewcombe/telstar-2/files/pages_wide.png)
 
 ## Introduction
@@ -34,31 +31,16 @@ available at https://edit.tf.
 The Docker image described here is a full implementation of TELSTAR application, and whilst the system is comprehensive,
 it is fairly simple to set up. In addition the system can be extended using a very simple plugin architecture.
 
-For the main differences between this version and previous versions see [Version Differences](VersionDifferences.md).
-
-<!--
-
-## Wiki Contents
-
-* [Introduction](Home.md)
-* [Installing Telstar](Installing Telstar.md)
-* [Routing](routing.md)
-* [Frames](frames.md)
-* [Configuration Options](configuration_options.md)
-* [Managing Telstar with Portainer](portainer.md)
-* [Orchestrating Telstar with Docker Compose](docker_compose.md)
-* [Orchestrating Telstar with Kubernetes](kubernetes.md)
-* [TelstarAPI](telstar_api.md)
-* [Plugins](telstar_plugins.md) -->
+For the main differences between this version and previous versions see [Version Differences](VersionDifferences).
 
 ## Installation
 
 Telstar is implemented using Docker containers. Details of how to install Telstar are detailed in the
-article [Installing Telstar](InstallingTelstar.md). Telstar can be configured and customised as required,
-see [Configuration Options](ConfigurationOptions.md) for details.
+article [Installing Telstar](InstallingTelstar). Telstar can be configured and customised as required,
+see [Configuration Options](ConfigurationOptions) for details.
 
 Once the system is installed and running it can be managed using Portainer,
-see [Managing Telstar with Portainer](ManagingTelstarWithPortainer.md).
+see [Managing Telstar with Portainer](ManagingTelstarWithPortainer).
 
 ![portainer.png](https://bitbucket.org/repo/LXaBk6A/images/2827664245-portainer.png)
 
@@ -66,12 +48,12 @@ see [Managing Telstar with Portainer](ManagingTelstarWithPortainer.md).
 
 As is typical with interactive viewdata systems, pages are numbered from 0 to 999999999 and consist of one or more
 frames with the suffix a-z, for example the first frame for page 200 would be 200a, the second 200b and so on (
-see [Routing](Routing.md) for more details). These frames are stored within Telstar's database as JSON objects (
+see [Routing](Routing) for more details). These frames are stored within Telstar's database as JSON objects (
 see https://www.json.org/) and uploaded to Telstar using a simple command line utility.
 
 The Telstar utility program simply interacts with the Telstar API which is a restful API. This can be used directly by
 any software making it simple to programmatically manage pages and routing information. Further details of the Telstar
-API and the command line utility can be found in the section [The Telstar API](TheTelstarAPI.md).
+API and the command line utility can be found in the section [The Telstar API](TheTelstarAPI).
 
 The simplest frame that can be viewed on TELSTAR would be defined as follows. This would create a simple information
 frame with some flashing content.
@@ -88,15 +70,15 @@ frame with some flashing content.
       }
     }
 
-In this example [Markup](Markup.md) has been used within the content, however, other content types can be used including
-edi.tf urls. See the section [Frames](Frames.md) for details.
+In this example [Markup](Markup) has been used within the content, however, other content types can be used including
+edi.tf urls. See the section [Frames](Frames) for details.
 
 There are several frame types that can be defined including basic information frames, response frames that can capture
 user entered data and gateway frames that allow full duplex connections to other systems.
-The [The Telstar API](TheTelstarAPI.md) can be used to manage the frames either using the command line
+The [The Telstar API](TheTelstarAPI) can be used to manage the frames either using the command line
 utility (https://glasstty.com/wp-content/uploads/2022/04/telstar-util-2.0.zip) or via custom software as required.
 
-Full details of all of the frame types and how to create them is described in the section [Frames](Frames.md).
+Full details of all of the frame types and how to create them is described in the section [Frames](Frames).
 
 ## Response Frames and Plugins
 
@@ -115,7 +97,7 @@ Plugins are simple to create and deploy within a Telstar container and can be wr
 platform.
 
 Further details of the Telstar Plugin framework and how to create them can be found in the
-section [Implementing Response Frames](ImplementingResponseFrames.md).
+section [Implementing Response Frames](ImplementingResponseFrames).
 
 ## Navigation and Routing
 
@@ -132,7 +114,7 @@ Users can jump directly to a known page by entering the page number using the fo
 92#_ into the current Telstar system will direct you to page 92.
 
 Full details of page numbering, zero-page routing and how to modify routing tables can be found in the
-section [Routing](Routing.md).
+section [Routing](Routing).
 
 ## Acknowledgements and Attributions
 
