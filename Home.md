@@ -36,6 +36,7 @@ following features.
 * TCP Service providing simple integration with Telephone and Packet Radio systems.
 * Baud Rate throttling to provide realistic 1970s transmissions speeds over TCP.
 * API for content and user management including bulk uploads from the local filesystem or a GitHub repository.
+* Primary and secondary database storage allowing content to be viewed before being published.
 
 ### System Components
 
@@ -69,7 +70,6 @@ routing, text headings, navigation messages etc. There are several frame types t
 json file, this makes it very simple to define basic information frames, gateway pages, response frames etc. and content
 can be defined as plain text, markup, or by using one of the popular frame editors such as _Edit.tf_ (https://edit.tf) 
 and ZXNet (https://zxnet.co.uk/teletext/editorfor).
-
 
 Frames are added and deleted using a cross platform command line  utility, _telstar-util_, which provides a  very simple
 way to access to the remote Telstar API. In addition, _telstar-util_ can be used to perform bulk uploading of frames 
