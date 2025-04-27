@@ -6,7 +6,7 @@ It is highly recommended that the Stacks feature of Portainer, inconjunction wit
 
 Pull the required images as follows (example shows amd64 image, see https://hub.docker.com/repository/docker/johnnewcombe/telstar/tags?page=1&ordering=last_updated) for the latest version for your architecture.
 
-    $ docker pull johnnewcombe/telstar:amd64-2.0-RC3.23 .
+    $ docker pull johnnewcombe/telstar:latest .
     $ docker pull mongo
 
 _Please note that the tag used with the official mongo image may need to be set to the system architecture that is to be used. Please see https://hub.docker.com/_/mongo.//
