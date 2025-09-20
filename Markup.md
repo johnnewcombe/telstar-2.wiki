@@ -8,7 +8,7 @@ The following example shows the definition for Double Height Yellow writing on a
 
     "[B][n][Y][D]Hello World"
 
-![Markup1.png](https://bitbucket.org/repo/aK55EE6/images/4100719406-Markup1.png)
+![Markup1.png](https://raw.githubusercontent.com/wiki/johnnewcombe/telstar-2/files/Markup1.png)
 
 The markup definitions are shown below.
 
@@ -46,7 +46,8 @@ Alpha-graphics can be defined in markup using a special markup syntax using doub
 
     "[y[Welcome to Telstar]]"
 
-![Markup2.png](https://bitbucket.org/repo/aK55EE6/images/3173024437-Markup2.png)
+![Markup2.png](https://raw.githubusercontent.com/wiki/johnnewcombe/telstar-2/files/Markup2.png)
+
 
 The character between the first and second bracket, i.e. the 'y' in the above exampple represents the colour to be used. Here is an example that includes a horozontal row of dots.
 
@@ -54,4 +55,4 @@ e.g.
 
     "[y[Welcome to Telstar]][c][m.]"
 
-![Markup3.png](https://bitbucket.org/repo/aK55EE6/images/906177579-Markup3.png)
+![Markup3.png](https://raw.githubusercontent.com/wiki/johnnewcombe/telstar-2/files/Markup3.png)
