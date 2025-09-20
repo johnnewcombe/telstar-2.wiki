@@ -165,12 +165,12 @@ Those remaining escape sequences which have not yet been allocated a specific me
 
 ### Processing Escape Sequences
 
-When a telesoftware downloading program encounters an escape sequence from categories 2 and 3, it stops taking characters from the frame, converting them and storing them in the output file. Instead, if it is an escape sequence, it recognises, then it processes the escape sequence, otherwise it simply ignores all the following characters until it reaches the escape sequence 7C,4C (EOL). __How does this work for binary files with no EOL? It is therefore important not to use unsupported escape sequences which may not include EOL sequence (7C, 4C)__)
+When a telesoftware downloading program encounters an escape sequence from categories 2 and 3, it stops taking characters from the frame, converting them and storing them in the output file. Instead, if it is an escape sequence, it recognises, then it processes the escape sequence, otherwise it simply ignores all the following characters until it reaches the escape sequence 7C,4C (EOL).
 
 The escape sequence 7C,49 instructs the downloading program to continue taking characters from the frame, convert them and store them in the output file. One further point for Information Providers concerting escape sequences is very important. If for some reason an escape sequence will not fit completely within the current frame (leaving room for the final |Zxxx (7C,5A,xxx), then the complete escape sequence and any following parameters up to the occurrence of 7C,49 __must__ be moved to the next frame. In no circumstances can an escape sequence be split across two frames.
 
 
-##Block Format
+## Block Format
 
 ### Header Block
 
@@ -186,7 +186,7 @@ i.e.
 
 ## Other Special Characters
 
-Apart the escape sequences described above, here is one other character which has a special meaning in the telesoftware file. This is the _three quarters_ character (7D). Whenever this character is encountered in a Telesoftware file, and it is NOT part of the escape sequence 7C,7D, it should be converted to the space character 20. The reason for this is a little complicated but is
+Apart from the escape sequences described above, here is one other character which has a special meaning in the telesoftware file. This is the _three quarters_ character (7D). Whenever this character is encountered in a Telesoftware file, and it is NOT part of the escape sequence 7C,7D, it should be converted to the space character 20. The reason for this is a little complicated but is
 related to the way in which Prestel stores frames of information. If the last, Say, six characters on a line of a Prestel frame are al spaces, then Prestel can reduce the number of characters transmitted to the microcomputer (or terminal) by stripping off the trailing spaces and transmitting a carriage return/line feed (CRLF) sequence instead. Since we do not want this feature for telesoftware, the way to ensure that Prestel does not strip trailing spaces is to convert the last character on each line when the file is loaded. If it is a space, then it is converted to the _three quarters_ character.
 
 Over the life of the format recommendations, the instructions for this situation have varied. Originally EVERY occurrence of the space character was replaced by the character _three quarters_. Then the decision was made to allow the conversion of spaces to be purely optional. The current position for uploading files is that conversion of a final space on a line is mandatory: conversion of
