@@ -57,7 +57,7 @@ See [Frames](Frames) for more information on frame redirects.
 
 ## Hash Guard Time
 
-For a client to move to the next frame it should send a '#' character back to the server. Telstar invokes a Hash Guard time of 200ms to aid Packet Radio access to Telstar which means that any hash sent to Telstar to get the next frame must occur after 200ms of any previous character sent. This is only really an issue it a navigation sequence is entered automatically whilst throttling is disabled, i.e. when accessing Telstar using the Telnet protocol.
+For a client to move to the next frame it should send a '#' character back to the server. Telstar invokes a Hash Guard time of 200ms to aid Packet Radio access to Telstar which means that any hash sent to Telstar to get the next frame must occur after 200ms of any previous character sent. This is only really an issue if a navigation sequence is entered automatically whilst throttling is disabled, i.e. when accessing Telstar using the Telnet protocol see [[Home]].
 
 The basic rule is that if a hash is received by Telstar within 200ms of a previous character, and we are in immediate mode, then it should be ignored.
 
