@@ -140,8 +140,6 @@ When a client first connects, TELSTAR attempts a simple negotiation with the cli
 
 Non-Telnet clients can safely ignore this negotiation request completely.
 
-## Baud Rate
-
 ## Throttling
 
 TELSTAR is designed to operate at 1200 baud when accessed by non-Telnet clients (see below), this speed is set at the server. There are two main reasons why throttling exists.
