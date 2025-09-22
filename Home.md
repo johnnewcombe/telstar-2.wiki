@@ -129,8 +129,46 @@ Details of how to install Telstar are detailed in the article [Installing Telsta
 ![portainer.png](https://bitbucket.org/repo/LXaBk6A/images/2827664245-portainer.png)
 
 
+## Telstar is not Telnet
+
+Whilst TELSTAR is accessed using TCP/IP it is not a Telnet Server. However, TELSTAR does include a Telnet parser which will respond to a very small subset of Telnet negotiation requests.
+
+When a client first connects, TELSTAR attempts a simple negotiation with the client to establish two protocol settings;
+
+* to ask the client to not use line mode;
+* to indicate that the server will echo any characters received,
+
+Non-Telnet clients can safely ignore this negotiation request completely.
+
+## Baud Rate
+
+## Throttling
+
+TELSTAR is designed to operate at 1200 baud when accessed by non-Telnet clients (see below), this speed is set at the server. There are two main reasons why throttling exists.
+
+* Prestel was 1200 Baud – This is not strictly accurate of course, it was the modems most commonly used with Prestel that received at 1200 baud, Prestel had a 300 baud service and other speeds were sometimes used for editors and administrators etc.
+
+One of the aims of Telstar was to recreate the feel of an online system such as Prestel. The near instant access but slow rendering of pages sets it apart from Teletext page displays of systems such as Ceefax and Oracle.
+
+* Menu Navigation – The way in which menus were navigated on a Prestel type system was primarily through single key presses, e.g. ‘2’ for the News Menu followed by ‘1’ for BBC News etc. A user pressing ‘2’ for the News Menu could immediately follow this by pressing 1 for BBC News and this would cancel the rendering of the News Menu and invoke rendering of the BBC News page. This may seem trivial today but this syetem worked really well and I particularly wanted Telstar to behave in this way to give users the full experience. This is only really possible with Telstar running at a throttled speed.
+
+Whilst TELSTAR is accessed using TCP/IP it is not a Telnet Server. However, TELSTAR does include a Telnet parser which will respond to a very small subset of Telnet negotiation requests. see Telstar is not Telnet above.
+
+If Telstar identifies the client as a Telnet client, the system will run at full speed. Non-Telnet clients can safely ignore this negotiation request completely. If you are writing a client and you want full speed access, simply send something like FF FD 03 after connecting. This is the IAC DO SUPPRESS-GO-AHEAD sequence.
+
+For example Richard Russell’s BBC Basic client uses the following code just after successfully connecting.
+
+    REM Start the telnet negotiation:
+    init$ = CHR$255 + CHR$253 + CHR$3 : REM IAC DO SUPPRESS-GO-AHEAD
+    PROCout(init$)
+
+Similarly if you want to use Richard’s client at the 1970/80s speed then simply remove that sequence e.g.
+
+    REM Start the telnet negotiation:
+    REM init$ = CHR$255 + CHR$253 + CHR$3 : REM IAC DO SUPPRESS-GO-AHEAD
+    REM PROCout(init$)
+
 ## Acknowledgements and Attributions
 
 The website icon is derived from work by Dan Farrimond. This original work and the icon is licensed under the Creative
 Commons Attribution-Share Alike 3.0 Unported license (https://creativecommons.org/licenses/by-sa/3.0/deed.en).
-

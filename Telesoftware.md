@@ -47,6 +47,9 @@ Prestel transmits and expects to receive characters as 7 data bits along with an
 
 After requesting Prestel to send a page, the receiving software should assume that, after a Short period of inactivity, a complete frame has been received.
 
+## Hash Guard Time
+
+For a client to move to the next frame it should send a '#' character back to the server. Telstar invokes a Hash Guard time of 200ms to aid Packet Radio access to Telstar which means that any hash sent to Telstar to get the next frame must occur after 200ms of any previous character sent.
 
 ## Zero Page Routing
 
